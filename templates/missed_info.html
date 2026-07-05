@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Missed Information</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+<div class="container mt-4">
+
+<h1>
+⚠️ Missed Information
+</h1>
+
+<h3 class="mt-4">
+Circulars
+</h3>
+
+<ul class="list-group mb-4">
+
+{% for circular in circulars %}
+
+<li class="list-group-item">
+
+{{ circular }}
+
+</li>
+
+{% endfor %}
+
+</ul>
+
+<h3>
+Personal Notices
+</h3>
+
+<ul class="list-group">
+
+{% for notice in notices %}
+
+<li class="list-group-item">
+
+{{ notice }}
+
+</li>
+
+{% endfor %}
+
+</ul>
+
+</div>
+
+</body>
+</html>

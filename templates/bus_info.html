@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Bus Information</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<body class="bg-light">
+
+<div class="container mt-5">
+
+<div class="card shadow">
+
+<div class="card-body">
+
+<h2>
+🚌 My Bus Information
+</h2>
+
+<hr>
+
+<h4>
+Bus Number : {{ bus_no }}
+</h4>
+
+<h4>
+Route : {{ route_name }}
+</h4>
+
+<br><br>
+
+<h4>
+Status : {{ bus_status }}
+</h4>
+
+<br><br>
+
+{% if bus_status == "CANCELLED" %}
+
+<h4>
+🚨 Recommended Bus :
+{{ recommended_bus }}
+</h4>
+
+{% endif %}
+
+<br><br>
+
+<h4>
+Alternative Bus :
+{{ alternative_bus }}
+</h4>
+
+<br><br>
+
+<h4>
+Suggestion :
+{{ note }}
+</h4>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

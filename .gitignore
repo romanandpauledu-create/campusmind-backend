@@ -1,0 +1,17 @@
+__pycache__/
+.vscode/
+uploads/
+*.pyc
+
+# Tesseract
+*.exe
+*.dll
+tessdata/
+
+# Virtual Environment
+venv/
+.venv/
+
+# Ignore Tesseract documentation
+*.1.html
+*.5.html
